@@ -2,6 +2,8 @@ name: gopenqa
 
 on: push
 
+
+permissions: {}
 jobs:
   gopenqa:
     name: gopenqa test
